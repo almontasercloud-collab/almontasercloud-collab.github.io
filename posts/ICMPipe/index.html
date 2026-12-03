@@ -43,19 +43,19 @@
 <meta property="og:locale" content="en" />
 <meta name="description" content="ICMP and the ICMPipe experiment" />
 <meta name="twitter:description" property="og:description" content="ICMP and the ICMPipe experiment" />
-<link rel="canonical" href="https://almontaserbabiker.com/posts/ICMPipe/" />
-<meta property="og:url" content="https://almontaserbabiker.com/posts/ICMPipe/" />
+<link rel="canonical" href="http://localhost:4000/posts/ICMPipe/" />
+<meta property="og:url" content="http://localhost:4000/posts/ICMPipe/" />
 <meta property="og:site_name" content="Almontaser Babiker" />
-<meta property="og:image" content="https://almontaserbabiker.com/assets/img/post_covers/ICMPipe.png" />
+<meta property="og:image" content="http://localhost:4000/assets/img/post_covers/ICMPipe.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-07-03T12:00:00+03:00" />
 <meta property="article:modified_time" content="2026-07-03T12:00:00+03:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://almontaserbabiker.com/assets/img/post_covers/ICMPipe.png" />
+<meta name="twitter:image" content="http://localhost:4000/assets/img/post_covers/ICMPipe.png" />
 <meta name="twitter:title" content="ICMPipe" />
 <meta name="twitter:site" content="@" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-07-03T12:00:00+03:00","datePublished":"2026-07-03T12:00:00+03:00","description":"ICMP and the ICMPipe experiment","headline":"ICMPipe","image":"https://almontaserbabiker.com/assets/img/post_covers/ICMPipe.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://almontaserbabiker.com/posts/ICMPipe/"},"url":"https://almontaserbabiker.com/posts/ICMPipe/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-07-03T12:00:00+03:00","datePublished":"2026-07-03T12:00:00+03:00","description":"ICMP and the ICMPipe experiment","headline":"ICMPipe","image":"http://localhost:4000/assets/img/post_covers/ICMPipe.png","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/posts/ICMPipe/"},"url":"http://localhost:4000/posts/ICMPipe/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -267,6 +267,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
+  const mobileQuery = window.matchMedia('(max-width: 575px)');
+
   function toVantaColor(cssColor) {
     const hexMatch = cssColor.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
     let channels;
@@ -319,7 +321,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let effect = null;
   function updateEffect(restart = false) {
-    if (document.body.dataset.pageLayout === 'post') {
+    if (
+      mobileQuery.matches ||
+      document.body.dataset.pageLayout === 'post'
+    ) {
       if (effect) {
         effect.destroy();
         effect = null;
@@ -368,6 +373,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   document.addEventListener('turbo:load', () => updateEffect());
+  mobileQuery.addEventListener('change', () => updateEffect(true));
   updateEffect();
 });
 </script>
@@ -2724,21 +2730,21 @@ Reassemble payloads
 
       
 
-      <a href="https://twitter.com/intent/tweet?text=ICMPipe%20-%20Almontaser%20Babiker&url=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FICMPipe%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Twitter" aria-label="Twitter">
+      <a href="https://twitter.com/intent/tweet?text=ICMPipe%20-%20Almontaser%20Babiker&url=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FICMPipe%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Twitter" aria-label="Twitter">
         <i class="fa-fw fa-brands fa-square-x-twitter"></i>
       </a>
     
 
       
 
-      <a href="https://www.facebook.com/sharer/sharer.php?title=ICMPipe%20-%20Almontaser%20Babiker&u=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FICMPipe%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Facebook" aria-label="Facebook">
+      <a href="https://www.facebook.com/sharer/sharer.php?title=ICMPipe%20-%20Almontaser%20Babiker&u=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FICMPipe%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Facebook" aria-label="Facebook">
         <i class="fa-fw fab fa-facebook-square"></i>
       </a>
     
 
       
 
-      <a href="https://t.me/share/url?url=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FICMPipe%2F&text=ICMPipe%20-%20Almontaser%20Babiker" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Telegram" aria-label="Telegram">
+      <a href="https://t.me/share/url?url=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FICMPipe%2F&text=ICMPipe%20-%20Almontaser%20Babiker" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Telegram" aria-label="Telegram">
         <i class="fa-fw fab fa-telegram"></i>
       </a>
     
@@ -2800,13 +2806,6 @@ Reassemble payloads
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/cwa/">Centralized Web AAA using Cisco ISE</a>
-        </li>
-      
-        
-        
-        
-        <li class="text-truncate lh-lg">
           <a href="/posts/PEAP_&EAP_TLS/">PEAP & EAP-TLS — Machine and User AAA</a>
         </li>
       
@@ -2814,7 +2813,7 @@ Reassemble payloads
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine and User AAA</a>
+          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine & User AAA</a>
         </li>
       
         
@@ -2822,6 +2821,13 @@ Reassemble payloads
         
         <li class="text-truncate lh-lg">
           <a href="/posts/Nexus-vpc-nic-teaming/">NIC Teaming to Cisco Nexus vPC</a>
+        </li>
+      
+        
+        
+        
+        <li class="text-truncate lh-lg">
+          <a href="/posts/ICMPipe/">ICMPipe</a>
         </li>
       
     </ul>
@@ -3711,18 +3717,6 @@ Reassemble payloads
   
 
   
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
     
 
 
@@ -3795,7 +3789,7 @@ Reassemble payloads
         </article>
       
         <article class="col">
-          <a href="/posts/cwa/" class="post-preview card h-100">
+          <a href="/posts/PEAP_&EAP_TLS/" class="post-preview card h-100">
             <div class="card-body">
               <!--
   Date format snippet
@@ -3807,16 +3801,16 @@ Reassemble payloads
 
 <time
   
-  data-ts="1788254700"
+  data-ts="1786094700"
   data-df="ll"
   
 >
-  Sep  1, 2026
+  Aug  7, 2026
 </time>
 
-              <h4 class="pt-0 my-2">Centralized Web AAA using Cisco ISE</h4>
+              <h4 class="pt-0 my-2">PEAP & EAP-TLS — Machine and User AAA</h4>
               <div class="text-muted">
-                <p>Central Web Authentication (CWA) provides a way to authenticate network users through a web portal before granting normal network access. In this lab, Cisco ISE is used to control the authenticatio...</p>
+                <p>As the previous PEAP &amp; MSCHAPv2 — Machine and User AAA lab article concluded, username and password authentication is not the most secure way to authenticate users or machines, especially given...</p>
               </div>
             </div>
           </a>

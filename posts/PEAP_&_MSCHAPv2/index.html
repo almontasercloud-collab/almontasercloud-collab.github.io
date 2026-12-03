@@ -39,27 +39,27 @@
 
   <!-- Begin Jekyll SEO tag v2.9.0 -->
 <meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="PEAP &amp; MSCHAPv2 — Machine and User AAA" />
+<meta property="og:title" content="PEAP &amp; MSCHAPv2 — Machine &amp; User AAA" />
 <meta property="og:locale" content="en" />
 <meta name="description" content="Network access does not depend solely on whether a user is sitting behind a keyboard. A domain-joined endpoint may need network connectivity to locate domain controllers, apply Group Policy, and perform other machine-level operations before a user even enters their credentials. Once the user logs in, the same endpoint may need to transition into a different access profile based on the identity of the person using it. This is where 802.1X, PEAP-MSCHAPv2, Cisco ISE, and Active Directory come together." />
 <meta name="twitter:description" property="og:description" content="Network access does not depend solely on whether a user is sitting behind a keyboard. A domain-joined endpoint may need network connectivity to locate domain controllers, apply Group Policy, and perform other machine-level operations before a user even enters their credentials. Once the user logs in, the same endpoint may need to transition into a different access profile based on the identity of the person using it. This is where 802.1X, PEAP-MSCHAPv2, Cisco ISE, and Active Directory come together." />
-<link rel="canonical" href="https://almontaserbabiker.com/posts/PEAP_&_MSCHAPv2/" />
-<meta property="og:url" content="https://almontaserbabiker.com/posts/PEAP_&_MSCHAPv2/" />
+<link rel="canonical" href="http://localhost:4000/posts/PEAP_&_MSCHAPv2/" />
+<meta property="og:url" content="http://localhost:4000/posts/PEAP_&_MSCHAPv2/" />
 <meta property="og:site_name" content="Almontaser Babiker" />
-<meta property="og:image" content="https://almontaserbabiker.com/assets/img/post_covers/MAB_to_PEAP.png" />
+<meta property="og:image" content="http://localhost:4000/assets/img/post_covers/MAB_to_PEAP.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-07-28T16:25:00+03:00" />
 <meta property="article:modified_time" content="2026-07-28T16:25:00+03:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://almontaserbabiker.com/assets/img/post_covers/MAB_to_PEAP.png" />
-<meta name="twitter:title" content="PEAP &amp; MSCHAPv2 — Machine and User AAA" />
+<meta name="twitter:image" content="http://localhost:4000/assets/img/post_covers/MAB_to_PEAP.png" />
+<meta name="twitter:title" content="PEAP &amp; MSCHAPv2 — Machine &amp; User AAA" />
 <meta name="twitter:site" content="@" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-07-28T16:25:00+03:00","datePublished":"2026-07-28T16:25:00+03:00","description":"Network access does not depend solely on whether a user is sitting behind a keyboard. A domain-joined endpoint may need network connectivity to locate domain controllers, apply Group Policy, and perform other machine-level operations before a user even enters their credentials. Once the user logs in, the same endpoint may need to transition into a different access profile based on the identity of the person using it. This is where 802.1X, PEAP-MSCHAPv2, Cisco ISE, and Active Directory come together.","headline":"PEAP &amp; MSCHAPv2 — Machine and User AAA","image":"https://almontaserbabiker.com/assets/img/post_covers/MAB_to_PEAP.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://almontaserbabiker.com/posts/PEAP_&_MSCHAPv2/"},"url":"https://almontaserbabiker.com/posts/PEAP_&_MSCHAPv2/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-07-28T16:25:00+03:00","datePublished":"2026-07-28T16:25:00+03:00","description":"Network access does not depend solely on whether a user is sitting behind a keyboard. A domain-joined endpoint may need network connectivity to locate domain controllers, apply Group Policy, and perform other machine-level operations before a user even enters their credentials. Once the user logs in, the same endpoint may need to transition into a different access profile based on the identity of the person using it. This is where 802.1X, PEAP-MSCHAPv2, Cisco ISE, and Active Directory come together.","headline":"PEAP &amp; MSCHAPv2 — Machine &amp; User AAA","image":"http://localhost:4000/assets/img/post_covers/MAB_to_PEAP.png","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/posts/PEAP_&_MSCHAPv2/"},"url":"http://localhost:4000/posts/PEAP_&_MSCHAPv2/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
-  <title>PEAP & MSCHAPv2 — Machine and User AAA | Almontaser Babiker</title>
+  <title>PEAP & MSCHAPv2 — Machine & User AAA | Almontaser Babiker</title>
 
   <!--
   The Favicons for Web, Android, Microsoft, and iOS (iPhone and iPad) Apps
@@ -267,6 +267,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
+  const mobileQuery = window.matchMedia('(max-width: 575px)');
+
   function toVantaColor(cssColor) {
     const hexMatch = cssColor.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
     let channels;
@@ -319,7 +321,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let effect = null;
   function updateEffect(restart = false) {
-    if (document.body.dataset.pageLayout === 'post') {
+    if (
+      mobileQuery.matches ||
+      document.body.dataset.pageLayout === 'post'
+    ) {
       if (effect) {
         effect.destroy();
         effect = null;
@@ -368,6 +373,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   document.addEventListener('turbo:load', () => updateEffect());
+  mobileQuery.addEventListener('change', () => updateEffect(true));
   updateEffect();
 });
 </script>
@@ -645,7 +651,7 @@ document.addEventListener('DOMContentLoaded', function () {
         
           
             
-              <span>PEAP & MSCHAPv2 — Machine and User AAA</span>
+              <span>PEAP & MSCHAPv2 — Machine & User AAA</span>
             
 
           
@@ -3017,7 +3023,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <article class="px-1" data-toc="true">
   <header>
-    <h1 data-toc-skip>PEAP & MSCHAPv2 — Machine and User AAA</h1>
+    <h1 data-toc-skip>PEAP & MSCHAPv2 — Machine & User AAA</h1>
     
 
     <div class="post-meta text-muted">
@@ -3109,7 +3115,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   
     <div id="toc-bar" class="d-flex align-items-center justify-content-between invisible">
-      <span class="label text-truncate">PEAP & MSCHAPv2 — Machine and User AAA</span>
+      <span class="label text-truncate">PEAP & MSCHAPv2 — Machine & User AAA</span>
       <button type="button" class="toc-trigger btn me-1">
         <i class="fa-solid fa-list-ul fa-fw"></i>
       </button>
@@ -3122,7 +3128,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     <dialog id="toc-popup" class="p-0">
       <div class="header d-flex flex-row align-items-center justify-content-between">
-        <div class="label text-truncate py-2 ms-4">PEAP & MSCHAPv2 — Machine and User AAA</div>
+        <div class="label text-truncate py-2 ms-4">PEAP & MSCHAPv2 — Machine & User AAA</div>
         <button id="toc-popup-close" type="button" class="btn-close btn-sm mx-3" aria-label="Close"></button>
       </div>
       <div id="toc-popup-content" class="px-4 py-3 pb-4"></div>
@@ -3831,21 +3837,21 @@ Method status list:
 
       
 
-      <a href="https://twitter.com/intent/tweet?text=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20and%20User%20AAA%20-%20Almontaser%20Babiker&url=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FPEAP_%26_MSCHAPv2%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Twitter" aria-label="Twitter">
+      <a href="https://twitter.com/intent/tweet?text=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20&%20User%20AAA%20-%20Almontaser%20Babiker&url=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FPEAP_%26_MSCHAPv2%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Twitter" aria-label="Twitter">
         <i class="fa-fw fa-brands fa-square-x-twitter"></i>
       </a>
     
 
       
 
-      <a href="https://www.facebook.com/sharer/sharer.php?title=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20and%20User%20AAA%20-%20Almontaser%20Babiker&u=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FPEAP_%26_MSCHAPv2%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Facebook" aria-label="Facebook">
+      <a href="https://www.facebook.com/sharer/sharer.php?title=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20&%20User%20AAA%20-%20Almontaser%20Babiker&u=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FPEAP_%26_MSCHAPv2%2F" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Facebook" aria-label="Facebook">
         <i class="fa-fw fab fa-facebook-square"></i>
       </a>
     
 
       
 
-      <a href="https://t.me/share/url?url=https%3A%2F%2Falmontaserbabiker.com%2Fposts%2FPEAP_%26_MSCHAPv2%2F&text=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20and%20User%20AAA%20-%20Almontaser%20Babiker" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Telegram" aria-label="Telegram">
+      <a href="https://t.me/share/url?url=http%3A%2F%2Flocalhost%3A4000%2Fposts%2FPEAP_%26_MSCHAPv2%2F&text=PEAP%20&%20MSCHAPv2%20%E2%80%94%20Machine%20&%20User%20AAA%20-%20Almontaser%20Babiker" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="Telegram" aria-label="Telegram">
         <i class="fa-fw fab fa-telegram"></i>
       </a>
     
@@ -3907,13 +3913,6 @@ Method status list:
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/cwa/">Centralized Web AAA using Cisco ISE</a>
-        </li>
-      
-        
-        
-        
-        <li class="text-truncate lh-lg">
           <a href="/posts/PEAP_&EAP_TLS/">PEAP & EAP-TLS — Machine and User AAA</a>
         </li>
       
@@ -3921,7 +3920,7 @@ Method status list:
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine and User AAA</a>
+          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine & User AAA</a>
         </li>
       
         
@@ -3929,6 +3928,13 @@ Method status list:
         
         <li class="text-truncate lh-lg">
           <a href="/posts/Nexus-vpc-nic-teaming/">NIC Teaming to Cisco Nexus vPC</a>
+        </li>
+      
+        
+        
+        
+        <li class="text-truncate lh-lg">
+          <a href="/posts/ICMPipe/">ICMPipe</a>
         </li>
       
     </ul>
@@ -4795,18 +4801,6 @@ Method status list:
 
   
     
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
   
 
   

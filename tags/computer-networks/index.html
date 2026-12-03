@@ -43,15 +43,15 @@
 <meta property="og:locale" content="en" />
 <meta name="description" content="Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions." />
 <meta name="twitter:description" property="og:description" content="Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions." />
-<link rel="canonical" href="https://almontaserbabiker.com/tags/computer-networks/" />
-<meta property="og:url" content="https://almontaserbabiker.com/tags/computer-networks/" />
+<link rel="canonical" href="http://localhost:4000/tags/computer-networks/" />
+<meta property="og:url" content="http://localhost:4000/tags/computer-networks/" />
 <meta property="og:site_name" content="Almontaser Babiker" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Computer Networks" />
 <meta name="twitter:site" content="@" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions.","headline":"Computer Networks","url":"https://almontaserbabiker.com/tags/computer-networks/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions.","headline":"Computer Networks","url":"http://localhost:4000/tags/computer-networks/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -217,6 +217,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
+  const mobileQuery = window.matchMedia('(max-width: 575px)');
+
   function toVantaColor(cssColor) {
     const hexMatch = cssColor.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
     let channels;
@@ -269,7 +271,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let effect = null;
   function updateEffect(restart = false) {
-    if (document.body.dataset.pageLayout === 'post') {
+    if (
+      mobileQuery.matches ||
+      document.body.dataset.pageLayout === 'post'
+    ) {
       if (effect) {
         effect.destroy();
         effect = null;
@@ -318,6 +323,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   document.addEventListener('turbo:load', () => updateEffect());
+  mobileQuery.addEventListener('change', () => updateEffect(true));
   updateEffect();
 });
 </script>
@@ -747,13 +753,6 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/cwa/">Centralized Web AAA using Cisco ISE</a>
-        </li>
-      
-        
-        
-        
-        <li class="text-truncate lh-lg">
           <a href="/posts/PEAP_&EAP_TLS/">PEAP & EAP-TLS — Machine and User AAA</a>
         </li>
       
@@ -761,7 +760,7 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine and User AAA</a>
+          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine & User AAA</a>
         </li>
       
         
@@ -769,6 +768,13 @@ document.addEventListener('DOMContentLoaded', function () {
         
         <li class="text-truncate lh-lg">
           <a href="/posts/Nexus-vpc-nic-teaming/">NIC Teaming to Cisco Nexus vPC</a>
+        </li>
+      
+        
+        
+        
+        <li class="text-truncate lh-lg">
+          <a href="/posts/ICMPipe/">ICMPipe</a>
         </li>
       
     </ul>

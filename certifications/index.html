@@ -41,10 +41,10 @@
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Certifications" />
 <meta property="og:locale" content="en" />
-<meta name="description" content="THE LEARNING JOURNEY Earned, not collected 07credentials3 providers" />
-<meta name="twitter:description" property="og:description" content="THE LEARNING JOURNEY Earned, not collected 07credentials3 providers" />
-<link rel="canonical" href="https://almontaserbabiker.com/certifications/" />
-<meta property="og:url" content="https://almontaserbabiker.com/certifications/" />
+<meta name="description" content="THE LEARNING JOURNEY Earned, not collected 09credentials3 providers" />
+<meta name="twitter:description" property="og:description" content="THE LEARNING JOURNEY Earned, not collected 09credentials3 providers" />
+<link rel="canonical" href="http://localhost:4000/certifications/" />
+<meta property="og:url" content="http://localhost:4000/certifications/" />
 <meta property="og:site_name" content="Almontaser Babiker" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-06-19T12:00:00+03:00" />
@@ -53,7 +53,7 @@
 <meta name="twitter:title" content="Certifications" />
 <meta name="twitter:site" content="@" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-06-19T12:00:00+03:00","datePublished":"2026-06-19T12:00:00+03:00","description":"THE LEARNING JOURNEY Earned, not collected 07credentials3 providers","headline":"Certifications","mainEntityOfPage":{"@type":"WebPage","@id":"https://almontaserbabiker.com/certifications/"},"url":"https://almontaserbabiker.com/certifications/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-06-19T12:00:00+03:00","datePublished":"2026-06-19T12:00:00+03:00","description":"THE LEARNING JOURNEY Earned, not collected 09credentials3 providers","headline":"Certifications","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/certifications/"},"url":"http://localhost:4000/certifications/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -231,6 +231,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
+  const mobileQuery = window.matchMedia('(max-width: 575px)');
+
   function toVantaColor(cssColor) {
     const hexMatch = cssColor.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
     let channels;
@@ -283,7 +285,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let effect = null;
   function updateEffect(restart = false) {
-    if (document.body.dataset.pageLayout === 'post') {
+    if (
+      mobileQuery.matches ||
+      document.body.dataset.pageLayout === 'post'
+    ) {
       if (effect) {
         effect.destroy();
         effect = null;
@@ -332,6 +337,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   document.addEventListener('turbo:load', () => updateEffect());
+  mobileQuery.addEventListener('change', () => updateEffect(true));
   updateEffect();
 });
 </script>
@@ -1214,6 +1220,158 @@ document.addEventListener('DOMContentLoaded', function () {
     <!-- combine -->
     
   
+    
+
+    
+    
+
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+
+    <!-- take out classes -->
+    
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+      
+    
+
+    <!-- lazy-load images -->
+    
+
+    
+      <!-- make sure the `<img>` is wrapped by `<a>` -->
+      
+
+      
+        <!-- create the image wrapper -->
+        
+
+        
+        
+      
+    
+
+    <!-- combine -->
+    
+  
+    
+
+    
+    
+
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+
+    <!-- take out classes -->
+    
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+      
+    
+
+    <!-- lazy-load images -->
+    
+
+    
+      <!-- make sure the `<img>` is wrapped by `<a>` -->
+      
+
+      
+        <!-- create the image wrapper -->
+        
+
+        
+        
+      
+    
+
+    <!-- combine -->
+    
+  
 
   
 
@@ -1291,12 +1449,29 @@ document.addEventListener('DOMContentLoaded', function () {
 			<p class="credential-showcase-eyebrow">THE LEARNING JOURNEY</p>
 			<h2 id="credential-showcase-title"><span class="me-2">Earned, not collected</span><a href="#credential-showcase-title" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 		</div>
-		<div class="credential-showcase-count"><strong>07</strong><span>credentials<br />3 providers</span></div>
+		<div class="credential-showcase-count"><strong>09</strong><span>credentials<br />3 providers</span></div>
 	</header>
 
 	<p class="credential-showcase-intro content-highlight-card">From networking fundamentals to enterprise security and access control, each credential marks a skill built through hands-on work.</p>
 
 	<div class="credential-grid">
+
+		<article class="credential-card credential-card--cisco">
+			<span class="credential-card-top"><span>CISCO · SECURITY</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+			<span class="credential-card-preview"><a href="/assets/img/certificates/10.png" class="popup img-link shimmer"><img src="/assets/img/certificates/10.png" alt="Cisco Certified Professional" loading="lazy" loading="lazy"></a></span>
+			<strong class="credential-card-title">Security Professional</strong>
+			<span class="credential-card-detail">Valid through 2029</span>
+			<a class="credential-card-open" href="/assets/img/certificates/10.png" target="_blank" rel="noopener noreferrer">View full certificate <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+		</article>
+
+		<article class="credential-card credential-card--cisco">
+			<span class="credential-card-top"><span>CISCO · SECURITY</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+			<span class="credential-card-preview"><a href="/assets/img/certificates/9.png" class="popup img-link shimmer"><img src="/assets/img/certificates/9.png" alt="Cisco Certified Specialist - Security Core certificate" loading="lazy" loading="lazy"></a></span>
+			<strong class="credential-card-title"> Security Identity Management</strong>
+			<span class="credential-card-detail">SISE 300-715 · Valid through 2029</span>
+			<a class="credential-card-open" href="/assets/img/certificates/9.png" target="_blank" rel="noopener noreferrer">View full certificate <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+		</article>
+
 		<article class="credential-card credential-card--cisco">
 			<span class="credential-card-top"><span>CISCO · SECURITY</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
 			<span class="credential-card-preview"><a href="/assets/img/certificates/3.png" class="popup img-link shimmer"><img src="/assets/img/certificates/3.png" alt="Cisco Certified Specialist - Security Core certificate" loading="lazy" loading="lazy"></a></span>
@@ -1396,13 +1571,6 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/cwa/">Centralized Web AAA using Cisco ISE</a>
-        </li>
-      
-        
-        
-        
-        <li class="text-truncate lh-lg">
           <a href="/posts/PEAP_&EAP_TLS/">PEAP & EAP-TLS — Machine and User AAA</a>
         </li>
       
@@ -1410,7 +1578,7 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine and User AAA</a>
+          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine & User AAA</a>
         </li>
       
         
@@ -1418,6 +1586,13 @@ document.addEventListener('DOMContentLoaded', function () {
         
         <li class="text-truncate lh-lg">
           <a href="/posts/Nexus-vpc-nic-teaming/">NIC Teaming to Cisco Nexus vPC</a>
+        </li>
+      
+        
+        
+        
+        <li class="text-truncate lh-lg">
+          <a href="/posts/ICMPipe/">ICMPipe</a>
         </li>
       
     </ul>

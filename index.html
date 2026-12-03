@@ -43,15 +43,15 @@
 <meta property="og:locale" content="en" />
 <meta name="description" content="Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions." />
 <meta name="twitter:description" property="og:description" content="Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions." />
-<link rel="canonical" href="https://almontaserbabiker.com/" />
-<meta property="og:url" content="https://almontaserbabiker.com/" />
+<link rel="canonical" href="http://localhost:4000/" />
+<meta property="og:url" content="http://localhost:4000/" />
 <meta property="og:site_name" content="Almontaser Babiker" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Almontaser Babiker" />
 <meta name="twitter:site" content="@" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","description":"Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions.","headline":"Almontaser Babiker","name":"Almontaser Babiker","sameAs":["https://www.linkedin.com/in/almontaser-babiker-07b20a231/","https://github.com/almontasercloud-collab"],"url":"https://almontaserbabiker.com/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","description":"Almontaser Babiker’s technical portfolio and blog covering network engineering, Security technologies, automation, and infrastructure solutions.","headline":"Almontaser Babiker","name":"Almontaser Babiker","sameAs":["https://www.linkedin.com/in/almontaser-babiker-07b20a231/","https://github.com/almontasercloud-collab"],"url":"http://localhost:4000/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -230,6 +230,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
+  const mobileQuery = window.matchMedia('(max-width: 575px)');
+
   function toVantaColor(cssColor) {
     const hexMatch = cssColor.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
     let channels;
@@ -282,7 +284,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let effect = null;
   function updateEffect(restart = false) {
-    if (document.body.dataset.pageLayout === 'post') {
+    if (
+      mobileQuery.matches ||
+      document.body.dataset.pageLayout === 'post'
+    ) {
       if (effect) {
         effect.destroy();
         effect = null;
@@ -331,6 +336,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   document.addEventListener('turbo:load', () => updateEffect());
+  mobileQuery.addEventListener('change', () => updateEffect(true));
   updateEffect();
 });
 </script>
@@ -1197,62 +1203,6 @@ document.addEventListener('DOMContentLoaded', function () {
     </article>
   
     <article class="card-wrapper card">
-      <a href="/posts/cwa/" class="post-preview row g-0 flex-md-row-reverse">
-        
-
-        
-
-        <div class="col-md-12">
-          <div class="card-body d-flex flex-column">
-            <h1 class="card-title my-2 mt-md-0">Centralized Web AAA using Cisco ISE</h1>
-
-            <div class="card-text content mt-0 mb-3">
-              <p>Central Web Authentication (CWA) provides a way to authenticate network users through a web portal before granting normal network access. In this lab, Cisco ISE is used to control the authenticatio...</p>
-            </div>
-
-            <div class="post-meta flex-grow-1 d-flex align-items-end">
-              <div class="me-auto">
-                <!-- posted date -->
-                <i class="far fa-calendar fa-fw me-1"></i>
-                <!--
-  Date format snippet
-  See: ${JS_ROOT}/modules/components/locale-datetime.js
--->
-
-
-
-
-<time
-  
-  data-ts="1788254700"
-  data-df="ll"
-  
->
-  Sep  1, 2026
-</time>
-
-
-                <!-- categories -->
-                
-                  <i class="far fa-folder-open fa-fw me-1"></i>
-                  <span class="categories">
-                    
-                      Labs,
-                      Cisco ISE
-                  </span>
-                
-              </div>
-
-              
-            </div>
-            <!-- .post-meta -->
-          </div>
-          <!-- .card-body -->
-        </div>
-      </a>
-    </article>
-  
-    <article class="card-wrapper card">
       <a href="/posts/PEAP_&EAP_TLS/" class="post-preview row g-0 flex-md-row-reverse">
         
 
@@ -1344,7 +1294,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         <div class="col-md-7">
           <div class="card-body d-flex flex-column">
-            <h1 class="card-title my-2 mt-md-0">PEAP & MSCHAPv2 — Machine and User AAA</h1>
+            <h1 class="card-title my-2 mt-md-0">PEAP & MSCHAPv2 — Machine & User AAA</h1>
 
             <div class="card-text content mt-0 mb-3">
               <p>Network access does not depend solely on whether a user is sitting behind a keyboard. A domain-joined endpoint may need network connectivity to locate domain controllers, apply Group Policy, and pe...</p>
@@ -1560,13 +1510,6 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/cwa/">Centralized Web AAA using Cisco ISE</a>
-        </li>
-      
-        
-        
-        
-        <li class="text-truncate lh-lg">
           <a href="/posts/PEAP_&EAP_TLS/">PEAP & EAP-TLS — Machine and User AAA</a>
         </li>
       
@@ -1574,7 +1517,7 @@ document.addEventListener('DOMContentLoaded', function () {
         
         
         <li class="text-truncate lh-lg">
-          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine and User AAA</a>
+          <a href="/posts/PEAP_&_MSCHAPv2/">PEAP & MSCHAPv2 — Machine & User AAA</a>
         </li>
       
         
@@ -1582,6 +1525,13 @@ document.addEventListener('DOMContentLoaded', function () {
         
         <li class="text-truncate lh-lg">
           <a href="/posts/Nexus-vpc-nic-teaming/">NIC Teaming to Cisco Nexus vPC</a>
+        </li>
+      
+        
+        
+        
+        <li class="text-truncate lh-lg">
+          <a href="/posts/ICMPipe/">ICMPipe</a>
         </li>
       
     </ul>
